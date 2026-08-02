@@ -7,10 +7,10 @@ An enterprise-level, dual-page interactive Tableau dashboard designed to deliver
 ## 📸 Dashboard Preview
 
 ### 1. Sales Dashboard Overview
-![Sales Dashboard](docs/images/sales_dashboard.png)
+![Sales Dashboard](docs/images/Sales_dashboard.png)
 
 ### 2. Customer Dashboard Overview
-![Customer Dashboard](docs/images/customer_dashboard.png)
+![Customer Dashboard](docs/images/Customer_dashboard.png)
 
 ---
 
